@@ -1,0 +1,45 @@
+tag_path,data_type,value,quality,timestamp
+Inverters/INV_01/PowerOutput,Float,245.3,Good,2024-01-15 10:23:44
+Inverters/INV_01/Status,Bool,1,Good,2024-01-15 10:23:44
+Inverters/INV_01/Temperature,Float,42.1,Good,2024-01-15 10:23:44
+Inverters/INV_01/Voltage,Float,398.7,Good,2024-01-15 10:23:44
+Inverters/INV_01/Current,Float,0.615,Good,2024-01-15 10:23:44
+Inverters/INV_01/ErrorCode,Int,0,Good,2024-01-15 10:23:44
+Inverters/INV_02/PowerOutput,Float,0.0,Bad,2024-01-15 10:23:44
+Inverters/INV_02/Status,Bool,0,Bad,2024-01-15 10:23:44
+Inverters/INV_02/Temperature,Float,0.0,Bad,2024-01-15 10:23:44
+Inverters/INV_02/Voltage,Float,0.0,Bad,2024-01-15 10:23:44
+Inverters/INV_02/Current,Float,0.0,Bad,2024-01-15 10:23:44
+Inverters/INV_02/ErrorCode,Int,5,Good,2024-01-15 10:23:44
+Inverters/INV_03/PowerOutput,Float,198.6,Good,2024-01-15 10:23:44
+Inverters/INV_03/Status,Bool,1,Good,2024-01-15 10:23:44
+Inverters/INV_03/Temperature,Float,39.4,Good,2024-01-15 10:23:44
+Inverters/INV_03/Voltage,Float,401.2,Good,2024-01-15 10:23:44
+Inverters/INV_03/Current,Float,0.495,Uncertain,2024-01-15 10:23:44
+Inverters/INV_03/ErrorCode,Int,0,Good,2024-01-15 10:23:44
+Meters/MTR_01/EnergyTotal,Float,15234.7,Good,2024-01-15 10:23:44
+Meters/MTR_01/PowerAC,Float,443.9,Good,2024-01-15 10:23:44
+Meters/MTR_01/PowerDC,Float,461.5,Good,2024-01-15 10:23:44
+Meters/MTR_01/Frequency,Float,50.02,Good,2024-01-15 10:23:44
+Meters/MTR_01/PowerFactor,Float,0.98,Good,2024-01-15 10:23:44
+Meters/MTR_02/EnergyTotal,Float,8901.3,Good,2024-01-15 10:23:44
+Meters/MTR_02/PowerAC,Float,0.0,Bad,2024-01-15 10:23:44
+Meters/MTR_02/PowerDC,Float,0.0,Bad,2024-01-15 10:23:44
+Meters/MTR_02/Frequency,Float,0.0,Bad,2024-01-15 10:23:44
+Meters/MTR_02/PowerFactor,Float,0.0,Uncertain,2024-01-15 10:23:44
+System/Alarms/ActiveCount,Int,3,Good,2024-01-15 10:23:44
+System/Alarms/LastAlarmMessage,String,INV_02 communication lost,Good,2024-01-15 10:23:44
+System/Alarms/LastAlarmTimestamp,String,2024-01-15 09:45:12,Good,2024-01-15 10:23:44
+System/Weather/Irradiance,Float,821.4,Good,2024-01-15 10:23:44
+System/Weather/AmbientTemp,Float,18.3,Good,2024-01-15 10:23:44
+System/Weather/WindSpeed,Float,3.7,Good,2024-01-15 10:23:44
+System/Plant/TotalPowerOutput,Float,443.9,Good,2024-01-15 10:23:44
+System/Plant/DailyEnergy,Float,2341.8,Good,2024-01-15 10:23:44
+System/Plant/inv01_power_backup,Float,245.3,Good,2024-01-15 10:23:44
+System/Plant/OnlineInverters,Int,2,Good,2024-01-15 10:23:44
+Inverters/INV_04/PowerOutput,Float,312.1,Good,2024-01-15 10:23:44
+Inverters/INV_04/Status,Bool,1,Good,2024-01-15 10:23:44
+Inverters/INV_04/Temperature,Float,44.8,Good,2024-01-15 10:23:44
+Inverters/INV_04/Voltage,Float,403.5,Good,2024-01-15 10:23:44
+Inverters/INV_04/Current,Float,0.774,Good,2024-01-15 10:23:44
+Inverters/INV_04/ErrorCode,Int,0,Good,2024-01-15 10:23:44
