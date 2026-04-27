@@ -8,7 +8,7 @@ class Tag:
         self._value=value
         self._quality=quality
         self._timestamp=timestamp
-        pass
+        
 
     def is_healthy(self):
         # TODO: Restituisce True se quality == "Good"

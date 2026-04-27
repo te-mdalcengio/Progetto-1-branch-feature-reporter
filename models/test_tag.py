@@ -1,6 +1,7 @@
 import pytest
-from tag import Tag
-from tag_group import TagGroup
+from models.tag import Tag
+from models.tag_group import TagGroup
+from analyzers.naming_analyzer import NamingAnalyzer
 """
 def test_is_healthy_true():
     t = Tag("Inverters/INV_01/PowerOutput", "float", 10, "Good", "2024")
@@ -102,12 +103,12 @@ def test_health_percentage(sample_group):
 def test_stats(sample_group):
     stats = sample_group.get_stats()
 
-    for k, v in stats.items():
-        for k, v in stats.items():
-            assert v["total"] == 2
-        assert v["good"] == 1
-        assert v["bad"] == 1
-        assert v["health_pct"] == 50.0
+    
+    assert stats["total"] == 4
+    assert stats["good"] == 2
+    assert stats["bad"] == 2
+    assert stats["uncertain"]==0
+    assert stats["health_pct"] == 50.0
 
 
 # ---- TEST 4: to_dict ----
