@@ -4,10 +4,12 @@ from models.tag_group import TagGroup
 
 class QualityAnalyzer:
     def __init__(self, tag_groups):
-        # Salva la lista di gruppi di tag da analizzare
+        # TODO: Salva la lista di gruppi di tag da analizzare
         self._tag_groups = tag_groups
 
     def global_stats(self):
+        # TODO: Restituisce dict con percentuali Good/Bad/Uncertain sul totale dei tag
+        # {"good_pct": ..., "bad_pct": ..., "uncertain_pct": ..., "total": ...}
         # Inizializzo i contatori globali
         total_tags = 0
         total_good = 0
@@ -54,6 +56,8 @@ class QualityAnalyzer:
         }
 
     def stats_by_folder(self):
+        # TODO: Restituisce lista di dict, uno per folder
+        # [{"folder": "Inverters", "good_pct": ..., ...}, ...]
         # Lista finale dei risultati per ogni folder
         result = []
 

@@ -1,7 +1,6 @@
 tag_path,data_type,value,quality,timestamp
 Inverters/INV_01/PowerOutput,Float,245.3,Good,2024-01-15 10:23:44
 Inverters/INV_01/Status,Bool,1,Good,2024-01-15 10:23:44
-Inverters/INV_01/Temperature,Float,42.1,Good,2024-01-15 10:23:44
 Inverters/INV_01/Voltage,Float,398.7,Good,2024-01-15 10:23:44
 Inverters/INV_01/Current,Float,0.615,Good,2024-01-15 10:23:44
 Inverters/INV_01/ErrorCode,Int,0,Good,2024-01-15 10:23:44

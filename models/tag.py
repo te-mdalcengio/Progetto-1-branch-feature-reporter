@@ -50,8 +50,8 @@ class Tag:
         listap = p.split("/")
         lastlevelpath = listap[-1]
 
-        pathnamecamelCase = r'^[a-z]+(?:[A-Z][a-z0-9]*)*$'
-        pathnamesnake_case = r'^[a-z]+(?:_[a-z0-9]+)*$'
+        pathnamecamelCase = r'^[a-zA-Z]+(?:[A-Z][a-z0-9]*)*$'
+        pathnamesnake_case = r'^[a-zA-Z]+(?:_[a-z0-9]+)*$'
 
         if re.match(pathnamecamelCase, lastlevelpath) or re.match(pathnamesnake_case, lastlevelpath):
             return True

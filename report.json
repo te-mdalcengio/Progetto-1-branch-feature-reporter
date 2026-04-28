@@ -1,0 +1,45 @@
+{
+  "summary": {
+    "total_tags": 43,
+    "good_quality_pct": 77,
+    "by_type": {
+      "Float": 31,
+      "Bool": 4,
+      "Int": 6,
+      "String": 2
+    }
+  },
+  "folders": [
+    {
+      "path": "Inverters",
+      "tag_count": 23,
+      "bad_quality_tags": [
+        "Inverters/INV_02/PowerOutput",
+        "Inverters/INV_02/Status",
+        "Inverters/INV_02/Temperature",
+        "Inverters/INV_02/Voltage",
+        "Inverters/INV_02/Current"
+      ],
+      "health_pct": 73.91304347826087
+    },
+    {
+      "path": "Meters",
+      "tag_count": 10,
+      "bad_quality_tags": [
+        "Meters/MTR_02/PowerAC",
+        "Meters/MTR_02/PowerDC",
+        "Meters/MTR_02/Frequency"
+      ],
+      "health_pct": 60.0
+    },
+    {
+      "path": "System",
+      "tag_count": 10,
+      "bad_quality_tags": [],
+      "health_pct": 100.0
+    }
+  ],
+  "warnings": [
+    "Tag 'inv01_power_backup' non rispetta naming convention"
+  ]
+}

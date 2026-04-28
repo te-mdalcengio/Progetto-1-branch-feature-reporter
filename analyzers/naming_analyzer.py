@@ -1,5 +1,4 @@
-from models.tag import Tag#torno indietro di una cartella con .. e poi entra su models e su tag
-
+from models.tag import Tag
 class NamingAnalyzer:
     def __init__(self, tags):
         # TODO: Salva la lista di tutti i Tag
